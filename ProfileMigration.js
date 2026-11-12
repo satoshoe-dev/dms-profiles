@@ -15,6 +15,51 @@
 //   migratedGlobals        BarWidgetDefaults.js MIGRATED_GLOBALS
 //   known(key)             true if SettingsSpec.js has the key
 
+// DMS 2.0 moved its folders from DankMaterialShell to dms (config, state,
+// cache, data). A profile saved under 1.6 holds absolute paths into the old
+// ones (customThemeFile, wallpapers), which only work through the symlinks DMS
+// leaves there. `moves` is [[old folder, new folder], ...]; every string (and
+// object key) that is one of the old folders or lies under it comes back under
+// the new one. Everything else is returned as it was.
+function relocatePaths(v, moves) {
+    if (!moves || moves.length === 0)
+        return v;
+    const move = s => {
+        for (const m of moves) {
+            if (s === m[0] || s.startsWith(m[0] + "/"))
+                return m[1] + s.substring(m[0].length);
+        }
+        return s;
+    };
+    const walk = x => {
+        if (typeof x === "string")
+            return move(x);
+        if (Array.isArray(x))
+            return x.map(walk);
+        if (x && typeof x === "object") {
+            const out = {};
+            for (const k of Object.keys(x))
+                out[move(k)] = walk(x[k]);
+            return out;
+        }
+        return x;
+    };
+    return walk(v);
+}
+
+// The moves for relocatePaths: each current DMS folder next to its old name.
+// Empty under DMS 1.6, whose folders are the old ones.
+function folderMoves(folders) {
+    const out = [];
+    for (const f of folders || []) {
+        const slash = f.lastIndexOf("/");
+        const legacy = f.substring(0, slash + 1) + "DankMaterialShell";
+        if (slash > 0 && legacy !== f)
+            out.push([legacy, f]);
+    }
+    return out;
+}
+
 // Settings format of DMS 1.6, the oldest the plugin runs on
 var baseVersion = 18;
 
