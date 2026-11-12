@@ -160,9 +160,13 @@ Item {
         return reader.text();
     }
 
+    // Paths into the folders DMS used before 2.0 point at the current ones
+    // (see Migration.relocatePaths)
+    readonly property var folderMoves: Migration.folderMoves([Paths.config, Paths.state, Paths.cache, Paths.data].map(u => Paths.strip(u)))
+
     function load(slug) {
         try {
-            return JSON.parse(store.readText(store.dir(slug) + "/profile.json"));
+            return Migration.relocatePaths(JSON.parse(store.readText(store.dir(slug) + "/profile.json")), store.folderMoves);
         } catch (e) {
             return null;
         }
