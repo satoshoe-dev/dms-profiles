@@ -7,6 +7,7 @@ import QtQuick
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -145,7 +146,7 @@ PluginSettings {
         width: parent ? parent.width : implicitWidth
         spacing: Theme.spacingS
 
-        DankTextField {
+        DTextField {
             id: newName
             width: parent.width - createButton.width - Theme.spacingS
             height: 40
@@ -153,7 +154,7 @@ PluginSettings {
             onAccepted: createButton.clicked()
         }
 
-        DankButton {
+        DButton {
             id: createButton
             text: I18n.trFor("dmsProfiles", "Create")
             buttonHeight: 40
@@ -256,7 +257,7 @@ PluginSettings {
                     anchors.margins: Theme.spacingS
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         id: handle
                         anchors.verticalCenter: parent.verticalCenter
                         name: "drag_indicator"
@@ -279,7 +280,7 @@ PluginSettings {
                         width: parent.width - handle.width - 80 - buttons.width - Theme.spacingS * 3
                         height: parent.height
 
-                        DankTextField {
+                        DTextField {
                             id: renameField
                             visible: row.renaming
                             anchors.verticalCenter: parent.verticalCenter
@@ -322,37 +323,37 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: 2
 
-                        DankActionButton {
+                        DActionButton {
                             visible: !row.modelData.active
                             iconName: "play_arrow"
                             tooltipText: I18n.trFor("dmsProfiles", "Apply")
                             onClicked: root.ipc(["apply", row.modelData.slug], () => root.later())
                         }
-                        DankActionButton {
+                        DActionButton {
                             visible: row.modelData.active && row.modelData.resettable
                             iconName: "undo"
                             tooltipText: I18n.trFor("dmsProfiles", "Undo changes since the profile was activated")
                             onClicked: root.ipc(["reset", row.modelData.slug], () => root.later())
                         }
-                        DankActionButton {
+                        DActionButton {
                             iconName: row.modelData.shown === false ? "visibility_off" : "visibility"
                             tooltipText: row.modelData.shown === false ? I18n.trFor("dmsProfiles", "Hidden from the profile picker") : I18n.trFor("dmsProfiles", "Shown in the profile picker")
                             opacity: row.modelData.shown === false ? 0.5 : 1
                             onClicked: root.ipc(["show", row.modelData.slug, row.modelData.shown === false ? "true" : "false"], () => root.later())
                         }
-                        DankActionButton {
+                        DActionButton {
                             iconName: "arrow_upward"
                             enabled: row.index > 0
                             opacity: enabled ? 1 : 0.3
                             onClicked: root.ipc(["move", row.modelData.slug, "left"], () => root.later())
                         }
-                        DankActionButton {
+                        DActionButton {
                             iconName: "arrow_downward"
                             enabled: row.index < root.profiles.length - 1
                             opacity: enabled ? 1 : 0.3
                             onClicked: root.ipc(["move", row.modelData.slug, "right"], () => root.later())
                         }
-                        DankActionButton {
+                        DActionButton {
                             iconName: row.renaming ? "check" : "edit"
                             tooltipText: I18n.trFor("dmsProfiles", "Rename")
                             onClicked: {
@@ -365,7 +366,7 @@ PluginSettings {
                                 }
                             }
                         }
-                        DankActionButton {
+                        DActionButton {
                             iconName: row.deleting ? "delete_forever" : "delete"
                             iconColor: row.deleting ? Theme.error : Theme.surfaceText
                             tooltipText: row.deleting ? I18n.trFor("dmsProfiles", "Click again to delete") : I18n.trFor("dmsProfiles", "Delete")
@@ -678,7 +679,7 @@ PluginSettings {
         defaultValue: true
     }
 
-    DankButton {
+    DButton {
         text: I18n.trFor("dmsProfiles", "Preview transition")
         buttonHeight: 36
         onClicked: root.ipc(["previewTransition", ""])
