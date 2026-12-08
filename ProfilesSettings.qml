@@ -124,7 +124,7 @@ PluginSettings {
     // can deliver "entered" before "exited"; only the owner may hide it.
     property var hintOwner: null
 
-    DankTooltipV2 {
+    DTooltipV2 {
         id: hint
     }
 
@@ -363,7 +363,7 @@ PluginSettings {
                                 width: parent.width
                                 spacing: 4
 
-                                DankIcon {
+                                DIcon {
                                     id: folderIcon
                                     anchors.verticalCenter: parent.verticalCenter
                                     name: "folder"
@@ -396,7 +396,7 @@ PluginSettings {
                                     }
                                 }
 
-                                DankIcon {
+                                DIcon {
                                     id: clearIcon
                                     visible: !!row.modelData.wallpaperFolder
                                     anchors.verticalCenter: parent.verticalCenter
