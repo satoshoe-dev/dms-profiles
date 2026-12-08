@@ -582,7 +582,7 @@ PluginComponent {
             SettingsData._selfWrite = false;
         const path = settingsFile.path;
         // Write in place: DMS watches the file entry, a renamed-over file is not noticed
-        Proc.runCommand("dmsProfiles.writeSettings", ["sh", "-c", "printf %s " + store.quote(Qt.btoa(text)) + " | base64 -d > " + store.quote(path + ".profiles-tmp") + " && cat " + store.quote(path + ".profiles-tmp") + " > " + store.quote(path) + " && rm -f " + store.quote(path + ".profiles-tmp")], (out, code) => callback(code === 0), 0, 10000);
+        Proc.runCommand("dmsProfiles.writeSettings", ["sh", "-c", "printf %s " + store.quote(store.b64(text)) + " | base64 -d > " + store.quote(path + ".profiles-tmp") + " && cat " + store.quote(path + ".profiles-tmp") + " > " + store.quote(path) + " && rm -f " + store.quote(path + ".profiles-tmp")], (out, code) => callback(code === 0), 0, 10000);
     }
 
     // Applies what DMS skips when it reloads settings.json from disk
