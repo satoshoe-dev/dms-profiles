@@ -11,6 +11,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: card
@@ -125,7 +126,7 @@ Item {
         x: card.shapeIndex === 0 ? card.imageWidth - width - Theme.spacingS : (card.imageWidth - width) / 2
         y: card.shapeIndex === 0 ? Theme.spacingS : card.imageHeight * (card.shapeIndex === 1 ? 0.04 : 0.1)
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: "check_circle"
             size: Theme.iconSize

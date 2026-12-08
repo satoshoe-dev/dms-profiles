@@ -13,6 +13,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Modules.DDash
+import qs.DCommon.Widgets
 
 DashTabComponent {
     id: root
@@ -125,7 +126,7 @@ DashTabComponent {
             width: parent.width
             spacing: Theme.spacingS
 
-            DankTextField {
+            DTextField {
                 id: nameField
                 width: parent.width - saveButton.width - Theme.spacingS
                 height: 40
@@ -134,7 +135,7 @@ DashTabComponent {
                 onAccepted: root.saveProfile(text)
             }
 
-            DankButton {
+            DButton {
                 id: saveButton
                 text: I18n.trFor("dmsProfiles", "Create")
                 iconName: "add"
