@@ -2,7 +2,7 @@
 
 [English](README.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [简体中文](README.zh_CN.md)
 
-Ein Plugin für [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell), das die Optik der Shell unter einem Namen speichert und zwischen diesen Optiken wechseln lässt. Ein Profil enthält Theme und Akzentfarbe, hellen oder dunklen Modus, das Hintergrundbild, die Leisten, den Rahmen, Transparenz, Schriften, Animationen und Desktop-Widgets samt ihrer Position.
+Ein Plugin für [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell), das die Optik der Shell unter einem Namen speichert und zwischen diesen Optiken wechseln lässt. Ein Profil enthält Theme und Akzentfarbe, hellen oder dunklen Modus, das Hintergrundbild, die Leisten, den Rahmen, Transparenz, Schriften, Animationen, Desktop-Widgets samt ihrer Position und die Widgets des Sperrbildschirms (Uhr-Stil und die übrigen).
 
 ![Profiles](assets/screenshot.png)
 

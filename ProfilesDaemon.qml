@@ -1,5 +1,6 @@
 // Profiles: complete looks of the shell (theme, accent, light/dark, wallpaper,
-// bars, frame, transparency, fonts, desktop widgets, chosen plugin settings)
+// bars, frame, transparency, fonts, desktop and lock screen widgets, chosen
+// plugin settings)
 // saved under a name and switched with a picker or IPC.
 //
 // Switching writes all settings to settings.json in one go and lets DMS reload
@@ -61,6 +62,10 @@ PluginComponent {
         "barInsetPaddingShared", "barInsetPaddingSyncAll", "frameBarInsetPadding",
         // positions and grid live in SessionData, see snapshot() and applyProfile()
         "desktopWidgetInstances",
+        // Lock screen widgets (clock style, date, status ...), DMS 2.0 and later.
+        // Positions are in desktopWidgetInstancePositions like the desktop ones.
+        // The greeter follows on its own when greeterFollowLockScreen is on.
+        "lockScreenWidgetInstances",
         // DMS 2.0 (settings version 42). Some replace keys above (radius,
         // animation speeds, dock); snapshot() only takes keys the running DMS has.
         "radiusStrength", "radiusMode", "fixedRadius",
@@ -444,11 +449,14 @@ PluginComponent {
         const wasConnected = root.connected(current);
         const want = dms.settings || {};
         const oldInstances = current.desktopWidgetInstances;
+        const oldLock = current.lockScreenWidgetInstances;
         const oldDocks = current.dockConfigs;
         for (const k in want)
             current[k] = want[k];
         if (Array.isArray(want.desktopWidgetInstances) && Array.isArray(oldInstances))
             current.desktopWidgetInstances = root.mergeWidgetInstances(oldInstances, want.desktopWidgetInstances);
+        if (Array.isArray(want.lockScreenWidgetInstances) && Array.isArray(oldLock))
+            current.lockScreenWidgetInstances = root.mergeLockWidgets(oldLock, want.lockScreenWidgetInstances);
         if (Array.isArray(want.dockConfigs) && Array.isArray(oldDocks))
             current.dockConfigs = root.mergeDocks(oldDocks, want.dockConfigs);
         const bars = dms.bars || {};
@@ -535,6 +543,20 @@ PluginComponent {
                 result.push(w);
         }
         return result;
+    }
+
+    // Like mergeWidgetInstances, but a password field the profile does not know
+    // stays as it is: switching must never leave a lock screen without it.
+    function mergeLockWidgets(current, wanted) {
+        const known = {};
+        for (const w of wanted)
+            known[w.id] = true;
+        const keep = {};
+        for (const inst of current) {
+            if (inst.widgetType === "lockAuth" && !known[inst.id])
+                keep[inst.id] = inst;
+        }
+        return root.mergeWidgetInstances(current, wanted).map(inst => keep[inst.id] || inst);
     }
 
     function settingsLoaded(dms) {

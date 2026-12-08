@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · **日本語** · [简体中文](README.zh_CN.md)
 
-[DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) 用のプラグインです。シェルの見た目に名前を付けて保存し、それらを切り替えられるようにします。プロファイルには、テーマとアクセントカラー、ライト/ダークモード、壁紙、バー、フレーム、透明度、フォント、アニメーション、デスクトップウィジェットとその位置が含まれます。
+[DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) 用のプラグインです。シェルの見た目に名前を付けて保存し、それらを切り替えられるようにします。プロファイルには、テーマとアクセントカラー、ライト/ダークモード、壁紙、バー、フレーム、透明度、フォント、アニメーション、デスクトップウィジェットとその位置、ロック画面のウィジェット（時計のスタイルなど）が含まれます。
 
 ![Profiles](assets/screenshot.png)
 

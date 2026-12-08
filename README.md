@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [简体中文](README.zh_CN.md)
 
-A plugin for [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) that saves the look of your shell under a name and lets you switch between these looks. A profile holds the theme and accent color, light or dark mode, the wallpaper, your bars, the frame, transparency, fonts, animations and desktop widgets with their positions.
+A plugin for [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) that saves the look of your shell under a name and lets you switch between these looks. A profile holds the theme and accent color, light or dark mode, the wallpaper, your bars, the frame, transparency, fonts, animations, desktop widgets with their positions and the lock screen widgets (clock style and the rest).
 
 ![Profiles](assets/screenshot.png)
 

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Português** · [Русский](README.ru.md) · [日本語](README.ja.md) · [简体中文](README.zh_CN.md)
 
-Um plugin para o [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) que salva a aparência do seu shell com um nome e permite alternar entre essas aparências. Um perfil guarda o tema e a cor de destaque, o modo claro ou escuro, o papel de parede, suas barras, a moldura, a transparência, as fontes, as animações e os widgets da área de trabalho com suas posições.
+Um plugin para o [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) que salva a aparência do seu shell com um nome e permite alternar entre essas aparências. Um perfil guarda o tema e a cor de destaque, o modo claro ou escuro, o papel de parede, suas barras, a moldura, a transparência, as fontes, as animações, os widgets da área de trabalho com suas posições e os widgets da tela de bloqueio (estilo do relógio e os demais).
 
 ![Profiles](assets/screenshot.png)
 

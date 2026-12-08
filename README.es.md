@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · **Español** · [Français](README.fr.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [简体中文](README.zh_CN.md)
 
-Un complemento para [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) que guarda el aspecto de tu shell con un nombre y te permite cambiar entre esos aspectos. Un perfil incluye el tema y el color de acento, el modo claro u oscuro, el fondo de pantalla, tus barras, el marco, la transparencia, las fuentes, las animaciones y los widgets de escritorio con sus posiciones.
+Un complemento para [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) que guarda el aspecto de tu shell con un nombre y te permite cambiar entre esos aspectos. Un perfil incluye el tema y el color de acento, el modo claro u oscuro, el fondo de pantalla, tus barras, el marco, la transparencia, las fuentes, las animaciones, los widgets de escritorio con sus posiciones y los widgets de la pantalla de bloqueo (estilo del reloj y los demás).
 
 ![Profiles](assets/screenshot.png)
 

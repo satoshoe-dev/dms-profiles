@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · **简体中文**
 
-一个 [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) 插件，可以把 shell 的外观以一个名称保存下来，并在这些外观之间切换。一个配置包含主题和强调色、浅色或深色模式、壁纸、状态栏、框架、透明度、字体、动画，以及桌面部件和它们的位置。
+一个 [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) 插件，可以把 shell 的外观以一个名称保存下来，并在这些外观之间切换。一个配置包含主题和强调色、浅色或深色模式、壁纸、状态栏、框架、透明度、字体、动画、桌面部件和它们的位置，以及锁屏部件（时钟样式等）。
 
 ![Profiles](assets/screenshot.png)
 
