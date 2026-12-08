@@ -52,7 +52,7 @@ gsettings set org.gnome.desktop.interface font-name \
 
 ## Voraussetzungen
 
-DankMaterialShell 1.6.1 oder neuer. Für den Übergang wird der Bildschirm mit `grim` aufgenommen, wenn es installiert ist, sonst mit `dms screenshot`, das bei DMS dabei ist. Ich nutze das Plugin unter niri. Fensterabstände, Eckenradius und Rahmenbreite schreibt DMS selbst in die Compositor-Konfiguration, daher sollten sie auch auf anderen von DMS unterstützten Compositors dem Profil folgen.
+DankMaterialShell 2.0.0 oder neuer. Für den Übergang wird der Bildschirm mit `grim` aufgenommen, wenn es installiert ist, sonst mit `dms screenshot`, das bei DMS dabei ist. Ich nutze das Plugin unter niri. Fensterabstände, Eckenradius und Rahmenbreite schreibt DMS selbst in die Compositor-Konfiguration, daher sollten sie auch auf anderen von DMS unterstützten Compositors dem Profil folgen.
 
 ## Installation
 

@@ -52,7 +52,7 @@ gsettings set org.gnome.desktop.interface font-name \
 
 ## Prérequis
 
-DankMaterialShell 1.6.1 ou plus récent. Pour la transition, l'écran est capturé avec `grim` s'il est installé, sinon avec `dms screenshot`, fourni avec DMS. J'utilise le plugin sous niri. L'espacement des fenêtres, le rayon des coins et la largeur de la bordure sont écrits par DMS lui-même dans la configuration du compositeur, ils devraient donc suivre le profil aussi sur les autres compositeurs pris en charge par DMS.
+DankMaterialShell 2.0.0 ou plus récent. Pour la transition, l'écran est capturé avec `grim` s'il est installé, sinon avec `dms screenshot`, fourni avec DMS. J'utilise le plugin sous niri. L'espacement des fenêtres, le rayon des coins et la largeur de la bordure sont écrits par DMS lui-même dans la configuration du compositeur, ils devraient donc suivre le profil aussi sur les autres compositeurs pris en charge par DMS.
 
 ## Installation
 

@@ -52,7 +52,7 @@ gsettings set org.gnome.desktop.interface font-name \
 
 ## 要求
 
-DankMaterialShell 1.6.1 或更新版本。过渡动画截取屏幕时，如果安装了 `grim` 就用它，否则用 DMS 自带的 `dms screenshot`。我在 niri 上使用这个插件。窗口间距、圆角半径和边框宽度由 DMS 自己写入合成器配置，所以在 DMS 支持的其他合成器上，它们也应该会跟随配置变化。
+DankMaterialShell 2.0.0 或更新版本。过渡动画截取屏幕时，如果安装了 `grim` 就用它，否则用 DMS 自带的 `dms screenshot`。我在 niri 上使用这个插件。窗口间距、圆角半径和边框宽度由 DMS 自己写入合成器配置，所以在 DMS 支持的其他合成器上，它们也应该会跟随配置变化。
 
 ## 安装
 
